@@ -1,0 +1,209 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  color: #333;
+}
+
+input {
+  font-size: 16px;
+  padding: 5px;
+  margin: 10px;
+}
+
+button {
+  font-size: 16px;
+  padding: 10px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#machine {
+  font-weight: bold;
+  margin-top: 20px;
+
+}
+
+#mensaje {
+  font-weight: bold;
+  margin-top: 20px;
+
+}
+
+
+
+
+table {
+    border-collapse: collapse;
+    font-size: 0.9em;
+    font-family: sans-serif;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+}
+
+
+table thead tr {
+    background-color: #009879;
+    color: #ffffff;
+    text-align: center;
+}
+
+table th,
+table td {
+    padding: 12px 15px;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+table tbody tr:nth-of-type(even) {
+    background-color: #e9e7e7;
+}
+
+table tbody tr:last-of-type {
+    border-bottom: 2px solid #009879;
+}
+
+table tbody tr:hover {
+    font-weight: bold;
+    color: #009879;
+}
+
+.euro-button {
+	color: #14396a;
+	font-size: 16px;
+	border-radius: 5px;
+	border: solid 1px #3866a3;
+	text-shadow: 1px 1px 0px #7cabde;
+	box-shadow: inset 1px 1px 2px 0px #bee3f9;
+	text-decoration: none;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+	font-family: Arial;
+	background: linear-gradient(180deg, #63b9ee 10%, #468dcf 100%);
+	display: inline-flex;
+	align-items: center;
+	padding: 0;
+}
+.euro-button:hover {
+	background: linear-gradient(180deg, #468dcf 10%, #63b9ee 100%);
+}
+.euro-button-text {
+	position: relative;
+	padding: 10px 18px;
+}
+.euro-button-icon {
+	position: relative;
+	border-right: 1px solid #ffffff29;
+	box-shadow: inset rgb(0 0 0 / 14%) -1px 0 0;
+	padding: 10px 10px;
+}
+
+.clear-button {
+	color: #14396a;
+	font-size: 16px;
+	border-radius: 5px;
+	border: solid 1px #a33838;
+	text-shadow: 1px 1px 0px #de7c7c;
+	box-shadow: inset 1px 1px 2px 0px #f9bebe;
+	text-decoration: none;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+	font-family: Arial;
+	background: linear-gradient(180deg, #ee6363 10%, #cf4646 100%);
+	display: inline-flex;
+	align-items: center;
+	padding: 0;
+}
+.clear-button:hover {
+	background: linear-gradient(180deg, #cf4646 10%, #ee6363 100%);
+}
+.clear-button-text {
+	position: relative;
+  color: #f3f3f3;
+	padding: 10px 18px;
+}
+.clear-button-icon {
+	position: relative;
+  color: #f3f3f3;
+	border-right: 1px solid #ffffff29;
+	box-shadow: inset rgb(0 0 0 / 14%) -1px 0 0;
+	padding: 10px 10px;
+}
+
+.dial-button {
+	color: #FFFFFF;
+	font-size: 16px;
+	border-radius: 5px;
+	border: solid 1px #4aa649;
+	padding: 10px 18px;
+	text-shadow: 1px 1px 0px #528009;
+	box-shadow: inset 1px 1px 2px 0px #a4e271;
+	text-decoration: none;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+	font-family: Arial;
+	background: linear-gradient(180deg, #61b871 10%, #1d9149 100%);
+	display: inline-block;
+	vertical-align: middle;
+}
+.dial-button:hover {
+	background: linear-gradient(180deg, #1d9149 10%, #61b871 100%);
+}
+.dial-button-text {
+	position: relative;
+	display: inline-block;
+
+}
+
+
+.dial-button-del {
+	color: #FFFFFF;
+	font-size: 16px;
+	border-radius: 5px;
+	border: solid 1px #a64949;
+	padding: 10px 18px;
+	text-shadow: 1px 1px 0px #800909;
+	box-shadow: inset 1px 1px 2px 0px #e27171;
+	text-decoration: none;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+	font-family: Arial;
+	background: linear-gradient(180deg, #b86161 10%, #911d1d 100%);
+	display: inline-block;
+	vertical-align: middle;
+}
+.dial-button-del:hover {
+	background: linear-gradient(180deg, #911d1d 10%, #b86161 100%);
+}
+
+.dial-button-ok {
+	color: #FFFFFF;
+	font-size: 16px;
+	border-radius: 5px;
+	border: solid 1px #5449a6;
+	padding: 10px 18px;
+	text-shadow: 1px 1px 0px #0d0980;
+	box-shadow: inset 1px 1px 2px 0px #7571e2;
+	text-decoration: none;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+	font-family: Arial;
+	background: linear-gradient(180deg, #6162b8 10%, #211d91 100%);
+	display: inline-block;
+	vertical-align: middle;
+}
+.dial-button-ok:hover {
+	background: linear-gradient(180deg, #291d91 10%, #6161b8 100%);
+}
